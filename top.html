@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music World - Header</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 112px; font-family: Tahoma, sans-serif; color: white;
+      background: linear-gradient(110deg, #17152f, #45206d 55%, #b33b76);
+      display: flex; align-items: center; justify-content: space-between; padding: 16px 34px; }
+    .brand { display: flex; align-items: center; gap: 16px; }
+    .logo { width: 58px; height: 58px; border-radius: 18px; display:grid; place-items:center;
+      background: rgba(255,255,255,.16); font-size: 30px; }
+    h1 { margin: 0; font-size: 28px; letter-spacing: 2px; }
+    p { margin: 5px 0 0; color: #eadcf6; font-size: 13px; }
+    .tag { border: 1px solid rgba(255,255,255,.45); border-radius: 30px; padding: 9px 16px;
+      font-size: 12px; letter-spacing: 1px; }
+    @media(max-width:600px) { body { padding: 12px 16px; } h1 { font-size:20px; } .tag { display:none; } }
+  </style>
+</head>
+<body>
+  <div class="brand">
+    <div class="logo">♫</div>
+    <div>
+      <h1>MUSIC WORLD</h1>
+      <p>ค้นพบเรื่องราวและเสน่ห์ของเสียงดนตรี</p>
+    </div>
+  </div>
+  <div class="tag">FEEL THE MUSIC • SHARE THE SOUND</div>
+</body>
+</html>

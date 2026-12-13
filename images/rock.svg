@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#171827"/><stop offset="1" stop-color="#9d2948"/></linearGradient></defs>
+<rect width="900" height="480" rx="28" fill="url(#g)"/>
+<path d="M0 360L130 260l80 60 100-170 90 120 110-190 90 180 100-80 200 180v120H0Z" fill="#241d2d" opacity=".75"/>
+<g transform="translate(260 90) rotate(-12 180 150)">
+<path d="M180 95c-40-55-120-35-125 25-5 45 35 70 65 80-10 55 30 100 80 90 45-10 65-60 45-100l105-115-30-30-115 105c-5-25-10-40-25-55z" fill="#e7b45e" stroke="#fff0c7" stroke-width="9"/>
+<path d="M175 160L410 0" stroke="#fff0c7" stroke-width="12"/><path d="M175 170L410 10" stroke="#4a2a35" stroke-width="3"/>
+<circle cx="145" cy="170" r="17" fill="#4a2a35"/><circle cx="205" cy="215" r="17" fill="#4a2a35"/>
+</g>
+<path d="M690 90l18 55 58 3-45 37 15 57-46-32-48 32 18-57-45-37 58-3z" fill="#ffcf70"/>
+<text x="54" y="72" fill="#fff" font-family="Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="8">ROCK MUSIC</text>
+<text x="55" y="430" fill="#fff" font-family="Arial,sans-serif" font-size="22">Electric guitar • Strong rhythm • Energy</text>
+</svg>

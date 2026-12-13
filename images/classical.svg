@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#172d4a"/><stop offset="1" stop-color="#8c6a9f"/></linearGradient></defs>
+<rect width="900" height="480" rx="28" fill="url(#g)"/>
+<circle cx="720" cy="120" r="95" fill="#f4d99c" opacity=".85"/>
+<g transform="translate(275 72)">
+<path d="M155 100c-65-50-120 10-90 75 18 38 55 55 45 105-12 62 38 100 85 70 35-22 38-70 5-100-25-22-35-48-20-75 20-38 20-58-25-75z" fill="#b76a42" stroke="#f5d8a5" stroke-width="9"/>
+<path d="M190 112L430 10l12 24-240 103z" fill="#e8c98c" stroke="#f5d8a5" stroke-width="5"/>
+<path d="M190 135L450 25" stroke="#f9edce" stroke-width="3"/>
+<path d="M135 150L120 360M155 155L150 365M175 150L180 360" stroke="#f9edce" stroke-width="2"/>
+<path d="M210 340l-45 55h100l-35-55" fill="#b76a42" stroke="#f5d8a5" stroke-width="7"/>
+</g>
+<g fill="none" stroke="#f4d99c" stroke-width="5"><path d="M80 170q65-45 130 0t130 0"/><path d="M80 195q65-45 130 0t130 0"/></g>
+<text x="54" y="72" fill="#fff" font-family="Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="5">CLASSICAL MUSIC</text>
+<text x="55" y="430" fill="#fff" font-family="Arial,sans-serif" font-size="22">Orchestra • Composition • Elegance</text>
+</svg>

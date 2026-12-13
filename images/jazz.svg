@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#102e3c"/><stop offset="1" stop-color="#b8783d"/></linearGradient></defs>
+<rect width="900" height="480" rx="28" fill="url(#g)"/>
+<circle cx="710" cy="115" r="90" fill="#f2c77a" opacity=".85"/>
+<g stroke="#f4d59a" stroke-width="9" fill="none" opacity=".9"><path d="M110 120q90-75 180 0t180 0t180 0"/><path d="M110 155q90-75 180 0t180 0t180 0"/></g>
+<path d="M370 155c-70 15-90 95-55 145 25 36 70 54 100 25l95-120c18-23 12-58-16-70-35-15-75 8-85 42l-30 95c-8 24-35 20-37 0-3-25 27-67 53-88" fill="#d69a48" stroke="#ffe0a3" stroke-width="10"/>
+<path d="M465 195l145-80 15 28-145 80z" fill="#f8e2b4"/><circle cx="612" cy="127" r="18" fill="#f8e2b4"/>
+<text x="54" y="72" fill="#fff" font-family="Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="8">JAZZ MUSIC</text>
+<text x="55" y="430" fill="#fff" font-family="Arial,sans-serif" font-size="22">Improvisation • Swing • Expression</text>
+</svg>
